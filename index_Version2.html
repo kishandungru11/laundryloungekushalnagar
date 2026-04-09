@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Laundry Lounge Coorg - Premium Laundry Service in Kushalnagar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>The Laundry Lounge</span>
+                    <small>Coorg</small>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#booking" class="nav-link">Booking</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Experience Premium Laundry in Coorg</h1>
+            <p class="hero-subtitle">Luxury laundry service with FREE delivery & professional care in Kushalnagar</p>
+            <p class="hero-location"><i class="fas fa-map-marker-alt"></i> Kudlur Industrial Area, Kushalnagar, Coorg</p>
+            <button class="btn btn-primary" onclick="scrollToBooking()">Book Now</button>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Quick Contact Banner -->
+    <section class="quick-contact">
+        <div class="container">
+            <div class="contact-banner">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <p class="label">Call Now</p>
+                        <a href="tel:9108265504">+91 91082 65504</a>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <p class="label">WhatsApp</p>
+                        <a href="https://wa.me/919108265504" target="_blank">+91 91082 65504</a>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <p class="label">Support</p>
+                        <a href="tel:9845482707">+91 98454 82707</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Delivery</h3>
+                    <p>Complimentary pickup and delivery across Kushalnagar & Coorg</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Eco-Friendly</h3>
+                    <p>Sustainable cleaning methods for your peace of mind</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Fast Service</h3>
+                    <p>24-48 hour turnaround on most orders</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>Premium care with 100% satisfaction promise</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Local Expert</h3>
+                    <p>Serving Coorg for years with trusted service</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>5-Star Rated</h3>
+                    <p>Trusted by hundreds of happy customers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Premium Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <h3>Regular Wash</h3>
+                    <p>Professional cleaning for everyday wear</p>
+                    <span class="price">From ₹150</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <h3>Dry Cleaning</h3>
+                    <p>Delicate fabrics treated with expert care</p>
+                    <span class="price">From ₹250</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <h3>Ironing & Pressing</h3>
+                    <p>Professional finishing for perfect results</p>
+                    <span class="price">From ₹100</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                    <h3>Specialty Care</h3>
+                    <p>Wedding dresses, leather, and more</p>
+                    <span class="price">From ₹500</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <h3>Express Service</h3>
+                    <p>Same day delivery available in Kushalnagar</p>
+                    <span class="price">From ₹300</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+                    <h3>Bulk Orders</h3>
+                    <p>Special discounts for bulk orders</p>
+                    <span class="price">Customized</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About The Laundry Lounge Coorg</h2>
+                    <p>Located in the heart of Kudlur Industrial Area, Kushalnagar, The Laundry Lounge is Coorg's premier laundry service provider. We combine luxury service with affordability, making premium laundry care accessible to everyone in Coorg.</p>
+                    <p>With years of expertise, we've perfected the art of fabric care using state-of-the-art equipment and eco-friendly products. Our team is dedicated to ensuring your clothes are treated with the utmost care and returned looking brand new.</p>
+                    <p>We serve the entire Coorg region including Kushalnagar, Madikeri, Virajpet, and surrounding areas with our FREE delivery service.</p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check"></i> Award-winning service in Coorg</li>
+                        <li><i class="fas fa-check"></i> Eco-conscious practices</li>
+                        <li><i class="fas fa-check"></i> Free delivery across Coorg</li>
+                        <li><i class="fas fa-check"></i> 24/7 customer support</li>
+                        <li><i class="fas fa-check"></i> Professional staff trained in fabric care</li>
+                        <li><i class="fas fa-check"></i> Trusted by hundreds of families</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">Book Your Service</h2>
+            <div class="booking-form-wrapper">
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pickup-date">Pickup Date *</label>
+                            <input type="date" id="pickup-date" name="pickup-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickup-time">Pickup Time *</label>
+                            <input type="time" id="pickup-time" name="pickup-time" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Type *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="regular">Regular Wash - ₹150</option>
+                            <option value="dry-cleaning">Dry Cleaning - ₹250</option>
+                            <option value="ironing">Ironing & Pressing - ₹100</option>
+                            <option value="specialty">Specialty Care - ₹500</option>
+                            <option value="express">Express Service - ₹300</option>
+                            <option value="combo">Combo Package - ₹600</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Delivery Address in Coorg *</label>
+                        <textarea id="address" name="address" rows="3" required placeholder="Enter your full address in Coorg"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Special Instructions</label>
+                        <textarea id="notes" name="notes" rows="2" placeholder="Any special care instructions..."></textarea>
+                    </div>
+
+                    <div class="delivery-info">
+                        <i class="fas fa-truck"></i>
+                        <p><strong>FREE Delivery Included!</strong> Your order will be picked up and delivered within 24-48 hours across Coorg.</p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:9108265504">+91 91082 65504</a></p>
+                    <p class="contact-label">Mon-Sun: 8AM - 8PM</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/919108265504" target="_blank">+91 91082 65504</a></p>
+                    <p class="contact-label">Quick support</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Support Number</h3>
+                    <p><a href="tel:9845482707">+91 98454 82707</a></p>
+                    <p class="contact-label">Alternative contact</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>Kudlur Industrial Area</p>
+                    <p>Kushalnagar, Coorg</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-city"></i>
+                    <h3>Service Area</h3>
+                    <p>Kushalnagar, Madikeri</p>
+                    <p>& Entire Coorg Region</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>info@thelaundrylounge.com</p>
+                    <p>hello@thelaundrylounge.com</p>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <h3>Find Us on Map</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.8123456789012!2d75.5!3d12.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba40000000000!2sKushalnagar%2C%20Coorg!5e0!3m2!1sen!2sin!4v1234567890123" width="100%" height="400" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>The Laundry Lounge</h4>
+                    <p>Premium Laundry Service in Coorg</p>
+                    <p>Kudlur Industrial Area, Kushalnagar</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#booking">Booking</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📞 <a href="tel:9108265504">91082 65504</a></p>
+                    <p>📞 <a href="tel:9845482707">98454 82707</a></p>
+                    <p>📍 Coorg, Karnataka</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="footer-bottom">&copy; 2026 The Laundry Lounge Coorg. All rights reserved. | Premium Laundry Service in Kushalnagar</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
